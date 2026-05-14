@@ -1,0 +1,12 @@
+---
+title: "Sampling"
+author: "Nicole Blackburn"
+output: html_document
+---
+
+```{r}
+knitr::opts_chunk$set(echo = TRUE,cache=TRUE, 
+                      autodep=TRUE, cache.comments=FALSE,
+                      message=FALSE, warning=FALSE)
+```
+
