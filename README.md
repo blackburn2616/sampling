@@ -1,2 +1,2 @@
 # sampling
-Applied Sampling
+Applied Sampling notes and worked examples
